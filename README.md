@@ -3,7 +3,6 @@ Primeiro projeto final da disciplina Estatística Aplicada à Computação, os r
 
 Segue o contexto e as instruções para o projeto:
 
-Projeto 1: Testes de Hipóteses em Saúde - Segurança de Fármacos
 A empresa farmacêutica GlobalXYZ acabou de concluir um ensaio clínico randomizado. Para promover
 transparência e reprodutibilidade dos resultados, ela (GlobalXYZ) disponibilizou o conjunto de dados para
 sua organização, uma instituição sem fins lucrativos com foco principal em segurança de medicamentos.
