@@ -14,7 +14,6 @@ dados e responder a algumas perguntas.
 O conjunto de dados drug_safety.csv foi obtido a partir do conjunto safety.rda, disponível em Hbiostat,
 cortesia do Department of Biostatistics da Vanderbilt University. Ele contém cinco eventos adversos: dor
 de cabeça, dor abdominal, dispepsia, infecção do trato respiratório superior, doença pulmonar obstrutiva
-
 crônica (DPOC), além de dados demográficos, sinais vitais, medidas laboratoriais etc. A razão entre obser-
 vações do medicamento e do placebo é de 2 para 1.
 
